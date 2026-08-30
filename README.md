@@ -21,8 +21,12 @@
 
 1. 下载本仓库的 [`Storm.scr`](./Storm.scr)
 2. 如果文件是从浏览器下载的,先右键 → **属性** → 勾选 **解除锁定** → 确定
-3. **右键 `Storm.scr` → 安装**(会自动复制到 `C:\Windows\System32` 并弹出设置对话框)
-   - 或手动:把 `Storm.scr` 复制到 `C:\Windows\System32`(需要管理员权限)
+3. 如图，右键再点击“安装”
+<img width="575" height="777" alt="image" src="https://github.com/user-attachments/assets/d5c3945a-9e7b-45bc-88d5-b20e30c24be3" />
+4. 如图2
+<img width="1125" height="667" alt="image" src="https://github.com/user-attachments/assets/3a102741-ccee-4567-9250-3f30689a7066" />
+5. 应用设置即可
+<img width="595" height="682" alt="image" src="https://github.com/user-attachments/assets/24091f9f-97dc-4595-9848-5410474450c6" />
 
 ## 🖥️ 使用
 
